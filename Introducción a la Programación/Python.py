@@ -15,7 +15,7 @@ p.put(1) # apilar
 elemento = p.get() # desapilar
 p.empty() # vacia ?
 
-#Teórica 7
+#Teórica 7 - Introducción a la Programación Imperativa
 
 def suma2 (x: int, y: int) -> int:
     res: int = x + y
@@ -34,11 +34,11 @@ def duplicar(x: list, y: list):
     y += x
     y *= 2
 
-#Teórica 8
+#Teórica 8 - Programación Imperativa: Arrays y Listas
 from array import *
 #a: array = array(typecode, [inicializers])
 
-#Práctica 6
+#Práctica 6 - Introducción a Lenguaje Imperativo
 #Ejercicio 1
 #1
 def imprimir_hola_mundo():
@@ -223,7 +223,7 @@ def viaje_aristotelico(partida: int):
         partida-=20
         print("Viajo veinte años al pasado, estamos en el año:" (partida))
 
-#Teórica 9
+#Teórica 9 - +TADs & Testing Estructural o Caja Blanca
 
 # archivo = open(”PATH AL ARCHIVO”, MODO, ENCODING)
 # MODO = w, r, t
@@ -237,7 +237,7 @@ print(contenido)
 # Cerrar el archivo
 archivo.close()
 
-##Práctica 7
+##Práctica 7 - Funciones sobre listas (tipos complejos)
 #Primera Parte
 #Ejercicio 1
 #1
