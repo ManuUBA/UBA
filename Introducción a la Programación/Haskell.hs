@@ -1,4 +1,4 @@
---Guía 3--
+--Guía 3 - Introduccón a Haskell--
 {- HLINT ignore "Redundant bracket" -}
 
 doubleMe x = x +x
@@ -162,7 +162,7 @@ comparar (a, b)
 f6 :: Float -> Int -> Bool
 f6 a b = truncate a == b
 
---Guía 4--
+--Guía 4 - Recursión sobre números enteros--
 --Ejercicio 1--
 
 fibonacci :: Integer ->Integer
@@ -407,7 +407,7 @@ auxpitagora p q r i = if p^2+q^2<=r^2
   then auxpitagora p (q-1) r (i+1)
   else auxpitagora p (q-1) r i
 
---Teórico 5--
+--Teórico 5 - Listas. Recursión sobre listas--
 longitud :: [t] -> Integer
 longitud [] = 0
 longitud [x] = 1
@@ -423,7 +423,7 @@ pertenece _ [] = False
 pertenece t [x] = x==t
 pertenece t x = t==head x || pertenece t (tail x)
 
---Práctica 5--
+--Guía 5 - Recursión sobre listas--
 --Ejercicio 1--
 --2--
 ultimo :: [t] -> t
@@ -648,7 +648,7 @@ descomponerEnPrimo n i x = if mod n (nEsimoPrimo i)==0
   then descomponerEnPrimo (div n (nEsimoPrimo i)) 1 (x++[nEsimoPrimo i])
   else descomponerEnPrimo n (i+1) x
 
---Guía 5++--
+--Guía 5++ - Renombre de Tipos--
 --Ejercicio 1--
 --a--
 type Punto2D = (Float,Float)
