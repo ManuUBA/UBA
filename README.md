@@ -1,49 +1,38 @@
-# 🎓 UBA – Licenciatura en Ciencia de Datos
+# 🎓 UBA — Material académico
 
-Repositorio de apuntes, ejercicios y material de estudio de la **Licenciatura en Ciencia de Datos** de la Facultad de Ciencias Exactas y Naturales de la Universidad de Buenos Aires (FCEN-UBA).
+Repositorio personal de material académico de la **Universidad de Buenos Aires (UBA)**, correspondiente a la carrera de la Facultad de Ciencias Exactas y Naturales.
 
-El objetivo de este repositorio es organizar y compartir material académico de las distintas materias de la carrera, facilitando el acceso a recursos de estudio y consulta.
+El repositorio reúne apuntes, ejercicios, trabajos prácticos, resoluciones y otros recursos desarrollados durante las distintas cursadas.
 
 ## 📚 Materias
 
-El repositorio se encuentra organizado en las siguientes áreas:
+El repositorio está organizado por materia:
 
-### Álgebra Lineal y Cálculo (ALC)
-Material de estudio correspondiente a los contenidos de álgebra lineal y cálculo.
-
-### Algoritmos y Programación I (Algo I)
-Apuntes y material relacionado con los fundamentos de algoritmos y programación.
-
-### Laboratorio de Datos
-Material académico relacionado con el análisis, procesamiento y trabajo con datos.
-
-## 📁 Estructura del repositorio
-
-```text
-UBA/
-│
-├── ALC/
-│
-├── Algo I/
-│
-├── Labo de Datos/
-│
-└── README.md
-```
+- **Álgebra Lineal y Cálculo (ALC):** material teórico, ejercicios y recursos de matemática.
+- **Algoritmos y Programación I:** ejercicios, prácticas y material de programación.
+- **Laboratorio de Datos:** trabajos prácticos y material relacionado con el análisis y procesamiento de datos.
+- **Sistemas Digitales:** material de estudio, ejercicios y trabajos prácticos relacionados con lógica digital y arquitectura de computadoras.
 
 ## 🎯 Objetivos
 
-- Centralizar material de estudio de la carrera.
-- Organizar los recursos por materia.
+- Centralizar el material académico de las materias cursadas.
+- Mantener organizados los apuntes y trabajos prácticos.
+- Documentar ejercicios y resoluciones.
 - Facilitar el repaso y la consulta de contenidos.
-- Compartir material que pueda resultar útil para otros estudiantes.
+- Compartir recursos que puedan resultar útiles para otros estudiantes.
+
+## ⚠️ Consideraciones
+
+- El material corresponde a trabajos y resoluciones personales.
+- Los contenidos pueden contener errores o estar sujetos a modificaciones.
+- Este repositorio no reemplaza el material oficial ni las clases de las materias.
+- Se recomienda contrastar las resoluciones con los enunciados y contenidos oficiales.
 
 ## 🎓 Información académica
 
 - **Universidad:** Universidad de Buenos Aires (UBA).
 - **Facultad:** Facultad de Ciencias Exactas y Naturales (FCEN).
-- **Carrera:** Licenciatura en Ciencia de Datos.
 
 ---
 
-*Repositorio personal de material académico y recursos de estudio.*
+*Repositorio personal de estudio y documentación académica.*
