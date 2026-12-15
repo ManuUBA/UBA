@@ -1,0 +1,34 @@
+
+{
+  "name": "sd-dev",
+  "image": "docker.io/twint/sd:latest",
+  "remoteUser": "ubuntu",
+  "updateRemoteUserUID": true,
+  "features": {},
+  "runArgs": [
+    "--platform=linux/amd64",
+    "--net=host",
+    "--ipc=host"
+  ],
+  "containerEnv": {
+    "WINIT_UNIX_BACKEND": "x11",
+    "WAYLAND_DISPLAY": "",
+    "DISPLAY": "${localEnv:DISPLAY}"
+  },
+  "remoteEnv": {
+    "WINIT_UNIX_BACKEND": "x11",
+    "WAYLAND_DISPLAY": "",
+    "DISPLAY": "${containerEnv:DISPLAY}"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "twint.hdl-studio",
+        "surfer-project.surfer",
+        "Hudson-River-Trading.vscode-slang",
+        "lramseyer.vaporview",
+        "kukdh1.verible-formatter"
+      ]
+    }
+  }
+}
